@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 Willkommen auf meinem GitHub-Profil
 
-<!--
-**kha12621996/kha12621996** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ich bin Kha Nguyen – Softwareentwickler aus Esslingen mit Fokus auf .NET, Java, TypeScript und Webentwicklung.
 
-Here are some ideas to get you started:
+👉 Besuche meine persönliche Website für Projekte, IT-Kenntnisse und Lebenslektionen:  
+[🔗 kha-nguyen.de](https://kha-nguyen.de)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Technologien
+
+- .NET (C#)
+- Java (IntelliJ)
+- PHP, SQL
+- TypeScript & Frontend-Frameworks
+
+## 📫 Kontakt
+[LinkedIn](https://www.linkedin.com/in/kha-nguyen-3b09b6225) • [Xing](https://www.xing.com/profile/Kha_Nguyen9/web_profiles) • [📬 E-Mail](mailto:kha.nguyen@comitment.de)
+
